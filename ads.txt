@@ -1,0 +1,6 @@
+# Authorized Digital Sellers — replace with your live AdSense lines after approval.
+# Google expects one record per line: DOMAIN, PUBLISHER_ACCOUNT_ID, RELATIONSHIP, CERT_AUTHORITY_ID
+# Example (do not use — replace pub-XXXXXXXXXXXXXXXX with your real publisher ID from AdSense):
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+#
+# Remove these comment lines in production so crawlers only see valid records.

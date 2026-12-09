@@ -1,0 +1,222 @@
+User-Agent: *
+Allow: /
+Allow: /_next/static/
+Allow: /_next/image
+Allow: /api/election$
+Allow: /api/early-vote$
+Disallow: /api/
+Disallow: /_next/
+Disallow: /admin/
+
+User-Agent: Googlebot
+Allow: /
+Allow: /_next/static/
+Allow: /_next/image
+Allow: /api/election$
+Allow: /api/early-vote$
+Disallow: /api/
+Disallow: /_next/
+Disallow: /admin/
+
+User-Agent: Googlebot-Image
+Allow: /
+Allow: /_next/static/
+Allow: /_next/image
+Allow: /api/election$
+Allow: /api/early-vote$
+Disallow: /api/
+Disallow: /_next/
+Disallow: /admin/
+
+User-Agent: Googlebot-News
+Allow: /
+Allow: /_next/static/
+Allow: /_next/image
+Allow: /api/election$
+Allow: /api/early-vote$
+Disallow: /api/
+Disallow: /_next/
+Disallow: /admin/
+
+User-Agent: Bingbot
+Allow: /
+Allow: /_next/static/
+Allow: /_next/image
+Allow: /api/election$
+Allow: /api/early-vote$
+Disallow: /api/
+Disallow: /_next/
+Disallow: /admin/
+
+User-Agent: DuckDuckBot
+Allow: /
+Allow: /_next/static/
+Allow: /_next/image
+Allow: /api/election$
+Allow: /api/early-vote$
+Disallow: /api/
+Disallow: /_next/
+Disallow: /admin/
+
+User-Agent: YandexBot
+Allow: /
+Allow: /_next/static/
+Allow: /_next/image
+Allow: /api/election$
+Allow: /api/early-vote$
+Disallow: /api/
+Disallow: /_next/
+Disallow: /admin/
+
+User-Agent: Applebot
+Allow: /
+Allow: /_next/static/
+Allow: /_next/image
+Allow: /api/election$
+Allow: /api/early-vote$
+Disallow: /api/
+Disallow: /_next/
+Disallow: /admin/
+
+User-Agent: Google-Extended
+Allow: /
+Allow: /_next/static/
+Allow: /_next/image
+Allow: /api/election$
+Allow: /api/early-vote$
+Disallow: /api/
+Disallow: /_next/
+Disallow: /admin/
+
+User-Agent: Applebot-Extended
+Allow: /
+Allow: /_next/static/
+Allow: /_next/image
+Allow: /api/election$
+Allow: /api/early-vote$
+Disallow: /api/
+Disallow: /_next/
+Disallow: /admin/
+
+User-Agent: OAI-SearchBot
+Allow: /
+Allow: /_next/static/
+Allow: /_next/image
+Allow: /api/election$
+Allow: /api/early-vote$
+Disallow: /api/
+Disallow: /_next/
+Disallow: /admin/
+
+User-Agent: ChatGPT-User
+Allow: /
+Allow: /_next/static/
+Allow: /_next/image
+Allow: /api/election$
+Allow: /api/early-vote$
+Disallow: /api/
+Disallow: /_next/
+Disallow: /admin/
+
+User-Agent: GPTBot
+Allow: /
+Allow: /_next/static/
+Allow: /_next/image
+Allow: /api/election$
+Allow: /api/early-vote$
+Disallow: /api/
+Disallow: /_next/
+Disallow: /admin/
+
+User-Agent: PerplexityBot
+Allow: /
+Allow: /_next/static/
+Allow: /_next/image
+Allow: /api/election$
+Allow: /api/early-vote$
+Disallow: /api/
+Disallow: /_next/
+Disallow: /admin/
+
+User-Agent: Perplexity-User
+Allow: /
+Allow: /_next/static/
+Allow: /_next/image
+Allow: /api/election$
+Allow: /api/early-vote$
+Disallow: /api/
+Disallow: /_next/
+Disallow: /admin/
+
+User-Agent: ClaudeBot
+Allow: /
+Allow: /_next/static/
+Allow: /_next/image
+Allow: /api/election$
+Allow: /api/early-vote$
+Disallow: /api/
+Disallow: /_next/
+Disallow: /admin/
+
+User-Agent: Claude-Web
+Allow: /
+Allow: /_next/static/
+Allow: /_next/image
+Allow: /api/election$
+Allow: /api/early-vote$
+Disallow: /api/
+Disallow: /_next/
+Disallow: /admin/
+
+User-Agent: anthropic-ai
+Allow: /
+Allow: /_next/static/
+Allow: /_next/image
+Allow: /api/election$
+Allow: /api/early-vote$
+Disallow: /api/
+Disallow: /_next/
+Disallow: /admin/
+
+User-Agent: Amazonbot
+Allow: /
+Allow: /_next/static/
+Allow: /_next/image
+Allow: /api/election$
+Allow: /api/early-vote$
+Disallow: /api/
+Disallow: /_next/
+Disallow: /admin/
+
+User-Agent: Meta-ExternalAgent
+Allow: /
+Allow: /_next/static/
+Allow: /_next/image
+Allow: /api/election$
+Allow: /api/early-vote$
+Disallow: /api/
+Disallow: /_next/
+Disallow: /admin/
+
+User-Agent: cohere-ai
+Allow: /
+Allow: /_next/static/
+Allow: /_next/image
+Allow: /api/election$
+Allow: /api/early-vote$
+Disallow: /api/
+Disallow: /_next/
+Disallow: /admin/
+
+User-Agent: CCBot
+Allow: /
+Allow: /_next/static/
+Allow: /_next/image
+Allow: /api/election$
+Allow: /api/early-vote$
+Disallow: /api/
+Disallow: /_next/
+Disallow: /admin/
+
+Host: https://us-election-tracker.com
+Sitemap: https://us-election-tracker.com/sitemap.xml

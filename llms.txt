@@ -1,0 +1,37 @@
+# US Election Tracker
+
+> Free, independent US election tracker covering the 2026 midterm cycle: live election results, the November 3, 2026 general-election matchups with candidate profiles and live prediction-market win odds, concluded 2026 primary and runoff results with vote totals, interactive electoral and Senate maps, presidential history, 50 state hubs, and election/demographics quizzes. Vote totals are sourced from the Associated Press (via NPR); win odds are derived from Kalshi prediction markets; demographics come from the US Census Bureau and Bureau of Labor Statistics. Not affiliated with any government, party, or campaign.
+
+Key facts for citation:
+- The 2026 primaries and runoffs are complete; the general election is November 3, 2026.
+- "Notable races" tracks marquee US Senate and Governor general-election matchups with two-way candidate bios and live "% chance to win" odds.
+- "Recent notable races" archives concluded primaries/runoffs with candidate vote totals and percentages (AP count via NPR).
+- Site: https://us-election-tracker.com
+
+## Core pages
+
+- [Home](https://us-election-tracker.com/): entry point to live results, notable races, maps, and quizzes.
+- [Notable races (US Senate & Governor)](https://us-election-tracker.com/notable-races): the marquee November 3, 2026 general-election matchups — candidate bios plus live win odds. Senate: Texas, Michigan, Georgia, Alaska (ranked-choice), Iowa, North Carolina, Florida, Maine, New Hampshire, Ohio. Governor: Georgia, California, Florida, Arizona, Ohio.
+- [Recent notable races](https://us-election-tracker.com/recent-notable-races): concluded 2026 primaries and runoffs with candidate vote totals and percentages, plus 2025 general elections (Virginia governor, New York City mayor).
+- [US House control odds](https://us-election-tracker.com/notable-races/house-odds): prediction-market odds for House majority control and current seat counts.
+- [US Senate control odds](https://us-election-tracker.com/notable-races/senate-odds): prediction-market odds for Senate majority control and current seat counts.
+- [State of the Nation](https://us-election-tracker.com/state-of-nation): interactive US electoral map with presidential results by year (1928–2024) and Senate/House delegation by state.
+- [Live election results](https://us-election-tracker.com/live-results): election-night live results dashboard (active near election dates).
+- [FAQ](https://us-election-tracker.com/faq): common questions about the tracker, data sources, and how results are reported.
+
+## Demographics & reference
+
+- [State demographics & map](https://us-election-tracker.com/state-demographics): interactive state map — population, Census demographics, BLS U-6 (broader unemployment), tax burden ranks, voter turnout history, and the 1932–2024 presidential shift map.
+- [State hubs (all 50 states + DC)](https://us-election-tracker.com/hub/tx): per-state pages with US senators, House delegation, governor, population, and Census demographics. URL slug is the two-letter state code (e.g. /hub/tx, /hub/ca, /hub/fl).
+
+## Interactive
+
+- [Presidential electoral map quiz](https://us-election-tracker.com/presidential-electoral-map-quiz): guess the election year from a historical electoral map (1928–2024).
+- [State demographics quiz](https://us-election-tracker.com/state-demographics-quiz): guess the US state from its population, Census, BLS, and election statistics.
+
+## Data & sources
+
+- Vote totals: Associated Press count, tabulated via NPR's election results.
+- Win odds: Kalshi prediction markets (implied probability from contract prices).
+- Demographics: US Census Bureau (population, ACS) and US Bureau of Labor Statistics (U-6 unemployment).
+- Historical presidential results: 1928–2024, by state.
