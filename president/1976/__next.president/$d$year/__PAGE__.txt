@@ -1,58 +1,57 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/0umf92h1sb77c.js"
-4:"/_next/static/chunks/3wdvg3zd23x21.js"
-5:I[39756,["$3","$4"],"default"]
-6:I[37457,["$3","$4"],"default"]
-e:I[97367,["$3","$4"],"OutletBoundary"]
-f:"$Sreact.suspense"
-12:"ViewportBoundary"
-13:I[97367,["$3","$4"],"$12"]
-14:"MetadataBoundary"
-15:I[97367,["$3","$4"],"$14"]
+3:"/_next/static/chunks/3hd3-dhgiavr0.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+d:I[97367,["$3"],"OutletBoundary"]
+e:"$Sreact.suspense"
+11:"ViewportBoundary"
+12:I[97367,["$3"],"$11"]
+13:"MetadataBoundary"
+14:I[97367,["$3"],"$13"]
+7:X
+7:C
 8:X
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":["$Lc",null,["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":"$@10","v":null,"s":"$8"}}]]
+9:[["children",{"s":{"n":"year","t":"d","k":"1976","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@a","v":"$7","s":"$8"},"c":"$Qb"}]]
+1:[["children",{"s":"president","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+15:Td54,election,election results,election results today,live election results,election live,election live results,election tracker,michigan senate primary 2026,michigan senate primary results,track election results,follow election results,check election results,where to see election results,vote results,election night results,real time election results,today's election results,election today,US election results,election results 2026,2026 election,texas primaries,texas election,texas election results,texas election today,texas election result,texas election results today,texas primary results,texas senate race,texas vote results,texas polls close,texas primary election,primary results,primary election results,senate primary results,governor primary results,primary election 2026,live primary results,primary election today,senate election results,governor election results,house election results,congressional election results,US senate race,governor race,presidential election results,electoral map,election map,election results by state,state election results,election results map,US election map,state of the nation,Congress results,Senate results,House results,when are election results available,when do polls close,election results FAQ,notable races,election results live,past primary results,election results archive,senate race results,how to follow election night,county by county results,election results website,state demographics,census demographics by state,state census data,election demographics,median income by state,poverty rate by state,population by state,US senators by state,US House delegation by state,state governor,governor by state,state tax burden,tax burden by state,state hub,state election results hub,census demographic snapshot,ACS demographics by state,presidential voting history by state,electoral history by state,congressional delegation,119th congress,state of the nation map,presidential election map,u-6 unemployment by state,u6 unemployment rate,bls u-6,labor underutilization,real unemployment rate,broad unemployment rate,unemployment map by state,state unemployment comparison,candidate tracker,senate candidate,governor primary candidates,primary candidate bios,notable upcoming races,election race explainers,presidential map quiz,electoral map quiz,guess the election year,US electoral college quiz,historical electoral map game,presidential election trivia,election map practice,state demographics quiz,guess the state quiz,state stats quiz,state ranking quiz,presidential shift by state,state voting shift map,presidential margin shift,two-party margin shift,swing state map,state realignment map,which states shifted republican,which states shifted democratic,presidential election shift,2020 to 2024 shift,state margin change map,red to blue states,blue to red states,voter turnout by state,state voter turnout,presidential voter turnout history,voter turnout history map,vep turnout,voter eligible population turnout,state turnout comparison,state population ranking,most populous state,least populous state,population by state 2022,state population quiz,which state has the highest population,which state has the lowest population,senate primary tracker,governor race 2026,ohio governor primary,texas senate runoff,maine senate primary,michigan senate primary,alaska senate race,florida governor primary,california governor primary,georgia governor primary0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0f172a"}],["$","meta","3",{"name":"color-scheme","content":"dark light"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"US Election Tracker — Free Election Tracker, Live Results, Map Quiz & State Hubs"}],["$","meta","1",{"name":"description","content":"Free US election tracker: live election results, notable upcoming races with candidate profiles, primaries, electoral map, presidential electoral map quiz (guess the election year), state demographics quiz (guess the state from Census + BLS stats), and 50 state hubs — senators, House, governor, population, Census demographics, BLS U-6 (real unemployment), tax burden ranks, 1932–2024 presidential shift map, and presidential history."}],["$","meta","2",{"name":"application-name","content":"US Election Tracker"}],["$","link","3",{"rel":"author","href":"https://us-election-tracker.com"}],["$","meta","4",{"name":"author","content":"US Election Tracker"}],["$","link","5",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","6",{"name":"keywords","content":"$15"}],"$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31"]}]}],null]}],"$L32"]}],"p":"$@33","v":null,"s":"$8"}},"a":"$@34","u":"$@35","b":"URIlY-G-YGk930nmUKMqS"}
+c:E{"digest":"NEXT_REDIRECT;replace;/state-of-nation?year=1976;308;"}
+36:I[27201,["$3"],"IconMark"]
+f:null
+16:["$","meta","7",{"name":"referrer","content":"origin-when-cross-origin"}]
+17:["$","meta","8",{"name":"creator","content":"US Election Tracker"}]
+18:["$","meta","9",{"name":"publisher","content":"US Election Tracker"}]
+19:["$","meta","10",{"name":"robots","content":"index, follow"}]
+1a:["$","meta","11",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}]
+1b:["$","meta","12",{"name":"category","content":"news"}]
+1c:["$","link","13",{"rel":"canonical","href":"https://us-election-tracker.com"}]
+1d:["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://us-election-tracker.com"}]
+1e:["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://us-election-tracker.com"}]
+1f:["$","meta","16",{"name":"format-detection","content":"telephone=no"}]
+20:["$","meta","17",{"name":"google-site-verification","content":"9hdG3eM3s8UtZiMPaoeJ3ELDcjp_rCOs_EpLYZwKG2w"}]
+21:["$","meta","18",{"name":"mobile-web-app-capable","content":"yes"}]
+22:["$","meta","19",{"name":"apple-mobile-web-app-title","content":"US Election Tracker"}]
+23:["$","meta","20",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}]
+24:["$","meta","21",{"property":"og:title","content":"US Election Tracker — Live Results, Electoral Map, Presidential Map Quiz & State Hubs"}]
+25:["$","meta","22",{"property":"og:description","content":"Free US election tracker: live election results, notable upcoming races with candidate profiles, primaries, electoral map, presidential electoral map quiz (guess the election year), state demographics quiz (guess the state from Census + BLS stats), and 50 state hubs — senators, House, governor, population, Census demographics, BLS U-6 (real unemployment), tax burden ranks, 1932–2024 presidential shift map, and presidential history."}]
+26:["$","meta","23",{"property":"og:url","content":"https://us-election-tracker.com"}]
+27:["$","meta","24",{"property":"og:site_name","content":"US Election Tracker"}]
+28:["$","meta","25",{"property":"og:locale","content":"en_US"}]
+29:["$","meta","26",{"property":"og:image","content":"https://us-election-tracker.com/og/site.png"}]
+2a:["$","meta","27",{"property":"og:image:alt","content":"US Election Tracker — live election results, presidential electoral map quiz, electoral map, state hubs (Congress, governor), Census demographics"}]
+2b:["$","meta","28",{"property":"og:type","content":"website"}]
+2c:["$","meta","29",{"name":"twitter:card","content":"summary_large_image"}]
+2d:["$","meta","30",{"name":"twitter:title","content":"US Election Tracker — Live Results, Electoral Map & Map Quiz"}]
+2e:["$","meta","31",{"name":"twitter:description","content":"Free US election tracker: live election results, notable upcoming races with candidate profiles, primaries, electoral map, presidential electoral map quiz (guess the election year), state demographics quiz (guess the state from Census + BLS stats), and 50 state hubs — senators, House, governor, population, Census demographics, BLS U-6 (real unemployment), tax burden ranks, 1932–2024 presidential shift map, and presidential history."}]
+2f:["$","meta","32",{"name":"twitter:image","content":"https://us-election-tracker.com/og/site-twitter.png"}]
+30:["$","link","33",{"rel":"icon","href":"/favicon.svg"}]
+31:["$","$L36","34",{}]
+32:["$","meta",null,{"name":"next-size-adjust","content":""}]
+35:true
+8:300
 8:C
-9:X
-c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":["$Ld",null,["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":"$@11","v":null,"s":"$9"}}]]
-a:[["children",{"s":{"n":"year","t":"d","k":"1976","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
-1:[["children",{"s":"president","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
-16:Td54,election,election results,election results today,live election results,election live,election live results,election tracker,michigan senate primary 2026,michigan senate primary results,track election results,follow election results,check election results,where to see election results,vote results,election night results,real time election results,today's election results,election today,US election results,election results 2026,2026 election,texas primaries,texas election,texas election results,texas election today,texas election result,texas election results today,texas primary results,texas senate race,texas vote results,texas polls close,texas primary election,primary results,primary election results,senate primary results,governor primary results,primary election 2026,live primary results,primary election today,senate election results,governor election results,house election results,congressional election results,US senate race,governor race,presidential election results,electoral map,election map,election results by state,state election results,election results map,US election map,state of the nation,Congress results,Senate results,House results,when are election results available,when do polls close,election results FAQ,notable races,election results live,past primary results,election results archive,senate race results,how to follow election night,county by county results,election results website,state demographics,census demographics by state,state census data,election demographics,median income by state,poverty rate by state,population by state,US senators by state,US House delegation by state,state governor,governor by state,state tax burden,tax burden by state,state hub,state election results hub,census demographic snapshot,ACS demographics by state,presidential voting history by state,electoral history by state,congressional delegation,119th congress,state of the nation map,presidential election map,u-6 unemployment by state,u6 unemployment rate,bls u-6,labor underutilization,real unemployment rate,broad unemployment rate,unemployment map by state,state unemployment comparison,candidate tracker,senate candidate,governor primary candidates,primary candidate bios,notable upcoming races,election race explainers,presidential map quiz,electoral map quiz,guess the election year,US electoral college quiz,historical electoral map game,presidential election trivia,election map practice,state demographics quiz,guess the state quiz,state stats quiz,state ranking quiz,presidential shift by state,state voting shift map,presidential margin shift,two-party margin shift,swing state map,state realignment map,which states shifted republican,which states shifted democratic,presidential election shift,2020 to 2024 shift,state margin change map,red to blue states,blue to red states,voter turnout by state,state voter turnout,presidential voter turnout history,voter turnout history map,vep turnout,voter eligible population turnout,state turnout comparison,state population ranking,most populous state,least populous state,population by state 2022,state population quiz,which state has the highest population,which state has the lowest population,senate primary tracker,governor race 2026,ohio governor primary,texas senate runoff,maine senate primary,michigan senate primary,alaska senate race,florida governor primary,california governor primary,georgia governor primary0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0f172a"}],["$","meta","3",{"name":"color-scheme","content":"dark light"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"US Election Tracker — Free Election Tracker, Live Results, Map Quiz & State Hubs"}],["$","meta","1",{"name":"description","content":"Free US election tracker: live election results, notable upcoming races with candidate profiles, primaries, electoral map, presidential electoral map quiz (guess the election year), state demographics quiz (guess the state from Census + BLS stats), and 50 state hubs — senators, House, governor, population, Census demographics, BLS U-6 (real unemployment), tax burden ranks, 1932–2024 presidential shift map, and presidential history."}],["$","meta","2",{"name":"application-name","content":"US Election Tracker"}],["$","link","3",{"rel":"author","href":"https://us-election-tracker.com"}],["$","meta","4",{"name":"author","content":"US Election Tracker"}],["$","link","5",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","6",{"name":"keywords","content":"$16"}],"$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31","$L32"]}]}],null]}],"$L33"]}],"p":"$@34","v":null,"s":"$9"}},"a":"$@35","u":"$@36","b":"iNUYVFAp4nztZuqxtSmbE"}
-d:E{"digest":"NEXT_REDIRECT;replace;/state-of-nation?year=1976;308;"}
-37:I[27201,["$3","$4"],"IconMark"]
-10:null
-17:["$","meta","7",{"name":"referrer","content":"origin-when-cross-origin"}]
-18:["$","meta","8",{"name":"creator","content":"US Election Tracker"}]
-19:["$","meta","9",{"name":"publisher","content":"US Election Tracker"}]
-1a:["$","meta","10",{"name":"robots","content":"index, follow"}]
-1b:["$","meta","11",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}]
-1c:["$","meta","12",{"name":"category","content":"news"}]
-1d:["$","link","13",{"rel":"canonical","href":"https://us-election-tracker.com"}]
-1e:["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://us-election-tracker.com"}]
-1f:["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://us-election-tracker.com"}]
-20:["$","meta","16",{"name":"format-detection","content":"telephone=no"}]
-21:["$","meta","17",{"name":"google-site-verification","content":"9hdG3eM3s8UtZiMPaoeJ3ELDcjp_rCOs_EpLYZwKG2w"}]
-22:["$","meta","18",{"name":"mobile-web-app-capable","content":"yes"}]
-23:["$","meta","19",{"name":"apple-mobile-web-app-title","content":"US Election Tracker"}]
-24:["$","meta","20",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}]
-25:["$","meta","21",{"property":"og:title","content":"US Election Tracker — Live Results, Electoral Map, Presidential Map Quiz & State Hubs"}]
-26:["$","meta","22",{"property":"og:description","content":"Free US election tracker: live election results, notable upcoming races with candidate profiles, primaries, electoral map, presidential electoral map quiz (guess the election year), state demographics quiz (guess the state from Census + BLS stats), and 50 state hubs — senators, House, governor, population, Census demographics, BLS U-6 (real unemployment), tax burden ranks, 1932–2024 presidential shift map, and presidential history."}]
-27:["$","meta","23",{"property":"og:url","content":"https://us-election-tracker.com"}]
-28:["$","meta","24",{"property":"og:site_name","content":"US Election Tracker"}]
-29:["$","meta","25",{"property":"og:locale","content":"en_US"}]
-2a:["$","meta","26",{"property":"og:image","content":"https://us-election-tracker.com/og/site.png"}]
-2b:["$","meta","27",{"property":"og:image:alt","content":"US Election Tracker — live election results, presidential electoral map quiz, electoral map, state hubs (Congress, governor), Census demographics"}]
-2c:["$","meta","28",{"property":"og:type","content":"website"}]
-2d:["$","meta","29",{"name":"twitter:card","content":"summary_large_image"}]
-2e:["$","meta","30",{"name":"twitter:title","content":"US Election Tracker — Live Results, Electoral Map & Map Quiz"}]
-2f:["$","meta","31",{"name":"twitter:description","content":"Free US election tracker: live election results, notable upcoming races with candidate profiles, primaries, electoral map, presidential electoral map quiz (guess the election year), state demographics quiz (guess the state from Census + BLS stats), and 50 state hubs — senators, House, governor, population, Census demographics, BLS U-6 (real unemployment), tax burden ranks, 1932–2024 presidential shift map, and presidential history."}]
-30:["$","meta","32",{"name":"twitter:image","content":"https://us-election-tracker.com/og/site-twitter.png"}]
-31:["$","link","33",{"rel":"icon","href":"/favicon.svg"}]
-32:["$","$L37","34",{}]
-33:["$","meta",null,{"name":"next-size-adjust","content":""}]
-36:true
-9:300
-9:C
-35:0
-b:"$undefined"
-7:"$undefined"
-11:"$undefined"
-34:"$undefined"
+34:0
+a:"$undefined"
+6:"$undefined"
+10:"$undefined"
+33:"$undefined"
